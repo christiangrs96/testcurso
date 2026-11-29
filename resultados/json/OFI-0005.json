@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0005",
+ "archivo": "OFI-0005.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Solicitud de aclaraciones sobre el estado financiero trimestral",
+  "cargo": "Intendente DEMO",
+  "emisor": "Intendencia DEMO de Conducta de Mercado",
+  "entidad": "Banco Andino DEMO S.A.",
+  "fecha": "2026-09-20",
+  "firmante": "Paola Vargas Flores",
+  "numero_oficio": "0796-2026-ID/DSF",
+  "plazo_dias": 7.0,
+  "referencia": "Carta N° 088-2026 de Banco Andino DEMO S.A.",
+  "ruc": "20996256821"
+ },
+ "revision_humana": false
+}

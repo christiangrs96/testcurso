@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0020",
+ "archivo": "OFI-0020.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Requerimiento de informacion sobre contratos de credito de consumo",
+  "cargo": "Jefe de Equipo DEMO",
+  "emisor": "Intendencia DEMO de Riesgos Operacionales",
+  "entidad": "Banco Costa Norte DEMO S.A.",
+  "fecha": "2026-01-22",
+  "firmante": "Milagros Valdivia Peralta",
+  "numero_oficio": "0587-2026-ID/DCM",
+  "plazo_dias": 15.0,
+  "referencia": "Carta N° 161-2026 de Banco Costa Norte DEMO S.A.",
+  "ruc": "20991892070"
+ },
+ "revision_humana": false
+}

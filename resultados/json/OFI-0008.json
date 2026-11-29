@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0008",
+ "archivo": "OFI-0008.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Requerimiento de informe sobre incidentes de seguridad de la informacion",
+  "cargo": "Intendente DEMO",
+  "emisor": "Intendencia DEMO de Riesgos Operacionales",
+  "entidad": "Caja Rural Valle Verde DEMO S.A.",
+  "fecha": "2026-03-06",
+  "firmante": "Andres Olivera Ibarra",
+  "numero_oficio": "0839-2026-ID/DCM",
+  "plazo_dias": 10.0,
+  "referencia": "Carta N° 023-2026 de Caja Rural Valle Verde DEMO S.A.",
+  "ruc": "20996964281"
+ },
+ "revision_humana": false
+}

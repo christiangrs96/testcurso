@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0002",
+ "archivo": "OFI-0002.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Remision de reportes de tasas de interes y comisiones vigentes",
+  "cargo": "Intendente DEMO",
+  "emisor": "Intendencia DEMO de Riesgos Operacionales",
+  "entidad": "Seguros Vicuna DEMO S.A.",
+  "fecha": "2026-03-18",
+  "firmante": "Paola Palacios Rojas",
+  "numero_oficio": "0955-2026-ID/DSF",
+  "plazo_dias": 7.0,
+  "referencia": "Carta N° 099-2026 de Seguros Vicuna DEMO S.A.",
+  "ruc": "20995524318"
+ },
+ "revision_humana": false
+}

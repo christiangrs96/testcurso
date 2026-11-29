@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0006",
+ "archivo": "OFI-0006.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Requerimiento de informe sobre incidentes de seguridad de la informacion",
+  "cargo": "Jefe de Equipo DEMO",
+  "emisor": "Intendencia DEMO de Conducta de Mercado",
+  "entidad": "Aseguradora Nueva Aurora DEMO S.A.",
+  "fecha": "2026-01-23",
+  "firmante": "Alvaro Bravo Escobar",
+  "numero_oficio": "0417-2026-ID/DRO",
+  "plazo_dias": 7.0,
+  "referencia": "Carta N° 023-2026 de Aseguradora Nueva Aurora DEMO S.A.",
+  "ruc": "20992371634"
+ },
+ "revision_humana": false
+}

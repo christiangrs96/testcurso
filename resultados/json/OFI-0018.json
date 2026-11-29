@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0018",
+ "archivo": "OFI-0018.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Requerimiento de informacion sobre polizas colectivas emitidas en el semestre",
+  "cargo": "Intendente DEMO",
+  "emisor": "Intendencia DEMO de Riesgos Operacionales",
+  "entidad": "Banco Cordillera DEMO S.A.",
+  "fecha": "2026-05-13",
+  "firmante": "Paola Quispe Salazar",
+  "numero_oficio": "0559-2026-ID/DSF",
+  "plazo_dias": 15.0,
+  "referencia": "Carta N° 244-2026 de Banco Cordillera DEMO S.A.",
+  "ruc": "20997531206"
+ },
+ "revision_humana": false
+}

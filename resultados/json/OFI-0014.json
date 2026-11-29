@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0014",
+ "archivo": "OFI-0014.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Requerimiento de informacion sobre la cartera de creditos al 30 de junio de 2026",
+  "cargo": "Intendente DEMO",
+  "emisor": "Intendencia DEMO de Conducta de Mercado",
+  "entidad": "Seguros Vicuna DEMO S.A.",
+  "fecha": "2026-07-10",
+  "firmante": "Miguel Bravo Herrera",
+  "numero_oficio": "0711-2026-ID/DCM",
+  "plazo_dias": 5.0,
+  "referencia": "Carta N° 336-2026 de Seguros Vicuna DEMO S.A.",
+  "ruc": "20995524318"
+ },
+ "revision_humana": false
+}

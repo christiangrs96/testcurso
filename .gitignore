@@ -1,0 +1,26 @@
+# Lo que Git no guarda en el repositorio del equipo
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.env
+*.duckdb
+*.duckdb.wal
+resultados/parquet/
+resultados/cuarentena/
+respaldo_rescate/
+_respaldo_*/
+*.log
+~$*
+
+.venv/
+.coverage
+htmlcov/
+
+# Inventarios locales de una laptop (pueden contener rutas/versiones del equipo)
+ambiente_instalado.txt
+diagnostico.json
+estado_git.txt

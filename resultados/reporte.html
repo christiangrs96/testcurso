@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Reporte del lote</title>
+<style>body{font-family:Segoe UI,Arial,sans-serif;margin:24px;color:#222}h1{font-size:22px}h2{font-size:17px;margin-top:26px}
+table{border-collapse:collapse;margin:8px 0}th,td{border:1px solid #bbb;padding:4px 10px;text-align:left;font-size:14px}th{background:#eee}
+p.nota{color:#555;font-size:13px}</style></head><body>
+<h1>Reporte del lote</h1><p class="nota">Generado el 29/11/2026 01:04. Documentos ficticios de práctica.</p>
+<h2>1. Archivos por estado</h2><p class="nota">Cada archivo recibido tiene un estado en el registro: ok, cuarentena, duplicado o error.</p><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>estado</th>
+      <th>archivos</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ok</td>
+      <td>20</td>
+    </tr>
+  </tbody>
+</table>
+<h2>2. Corridas</h2><p class="nota">Una fila por corrida: «saltados» son los archivos que ya estaban procesados y no se repitieron.</p><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>inicio</th>
+      <th>modo</th>
+      <th>trabajadores</th>
+      <th>archivos</th>
+      <th>saltados</th>
+      <th>ok</th>
+      <th>cuarentena</th>
+      <th>duplicados</th>
+      <th>errores</th>
+      <th>segundos</th>
+      <th>documentos_por_minuto</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2026-11-29T00:59:37</td>
+      <td>secuencial</td>
+      <td>1</td>
+      <td>20</td>
+      <td>0</td>
+      <td>20</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>306.9</td>
+      <td>3.9</td>
+    </tr>
+  </tbody>
+</table>
+<h2>3. Tiempo por etapa</h2><p class="nota">La etapa con más segundos es el cuello de botella.</p><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>etapa</th>
+      <th>segundos</th>
+      <th>porcentaje</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>control</td>
+      <td>0.0</td>
+      <td>0,0 %</td>
+    </tr>
+    <tr>
+      <td>ingesta</td>
+      <td>0.0</td>
+      <td>0,0 %</td>
+    </tr>
+    <tr>
+      <td>ocr</td>
+      <td>306.7</td>
+      <td>100,0 %</td>
+    </tr>
+    <tr>
+      <td>pln</td>
+      <td>0.0</td>
+      <td>0,0 %</td>
+    </tr>
+  </tbody>
+</table>
+<h2>4. Apartados: cuarentena, duplicados y errores</h2><p class="nota">Cada uno con su motivo; una persona decide qué hacer.</p><p>Ninguno.</p>
+<h2>5. Lista «revisar»: campos vacíos por tipo</h2><p class="nota">Lo que el pipeline no pudo llenar queda para revisión humana.</p><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>tipo</th>
+      <th>campo</th>
+      <th>documentos con el campo vacío</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>oficio</td>
+      <td>asunto</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+</body></html>

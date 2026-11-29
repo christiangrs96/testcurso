@@ -1,0 +1,2 @@
+# Solo para sesiones opcionales de LLM/Transformers; no es necesario para el flujo B.
+-e .[full]

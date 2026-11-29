@@ -1,0 +1,12 @@
+GRUPO-2 - PIPELINE DE EXTRACCIÓN DOCUMENTAL
+
+Empiece por README.md.
+
+Ruta objetivo:
+C:\Users\crojass\OneDrive - SBS\Documentos\Cursos\Extracción documental\Trabajo Final\Grupo-2
+
+Comandos principales (PowerShell, desde la raíz):
+  .\scripts\configurar_windows.ps1
+  .\scripts\probar_e2e.ps1 -Limpiar
+
+El proyecto usa únicamente los 20 oficios ficticios del curso y no depende de C:\curso.

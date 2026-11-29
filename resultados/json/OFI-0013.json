@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0013",
+ "archivo": "OFI-0013.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Solicitud de plan de accion para el cierre de observaciones de la visita de inspeccion",
+  "cargo": "Intendente DEMO",
+  "emisor": "Intendencia DEMO de Riesgos Operacionales",
+  "entidad": "Financiera Altiplano DEMO S.A.",
+  "fecha": "2026-06-10",
+  "firmante": "Hugo Flores Zevallos",
+  "numero_oficio": "0083-2026-ID/DSF",
+  "plazo_dias": 7.0,
+  "referencia": "Carta N° 081-2026 de Financiera Altiplano DEMO S.A.",
+  "ruc": "20990944050"
+ },
+ "revision_humana": false
+}

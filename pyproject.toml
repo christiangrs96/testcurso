@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mi_pipeline"
+version = "1.0.0"
+description = "Pipeline académico portable de extracción documental del Grupo 2."
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "PyYAML>=6.0,<7",
+    "pydantic>=2.6,<3",
+    "duckdb>=1.0,<2",
+    "pandas>=2.0,<3.1",
+    "numpy>=1.24,<3",
+    "pymupdf>=1.24,<2",
+    "pypdf>=4,<7",
+    "pdfplumber>=0.11,<1",
+    "python-docx>=1.1,<2",
+    "beautifulsoup4>=4.12,<5",
+    "lxml>=5,<7",
+    "opencv-python-headless>=4.8,<5",
+    "pytesseract>=0.3.10,<1",
+    "Pillow>=10,<14",
+    "rapidfuzz>=3.6,<4",
+    "spacy>=3.7,<4",
+    "scikit-learn>=1.4,<2",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest>=8,<10",
+    "build>=1.2,<2",
+]
+llm = [
+    "ollama>=0.4,<1",
+]
+transformers = [
+    "transformers>=4.40,<6",
+    "torch>=2.2,<3",
+]
+full = [
+    "pytest>=8,<10",
+    "build>=1.2,<2",
+    "ollama>=0.4,<1",
+    "transformers>=4.40,<6",
+    "torch>=2.2,<3",
+]
+
+[project.scripts]
+mi-pipeline-diagnostico = "mi_pipeline.diagnostico:main"
+
+[tool.setuptools.packages.find]
+include = ["mi_pipeline*"]
+exclude = ["mi_pipeline.tests*", "mi_pipeline._respaldo*"]
+
+[tool.setuptools.package-data]
+mi_pipeline = ["config/*.yaml", "config/*.json"]
+
+[tool.pytest.ini_options]
+markers = ["regresion: compara la salida de hoy con la salida aprobada del golden set"]
+addopts = "-ra"

@@ -1,0 +1,2 @@
+# Instala el flujo base y las pruebas usando los rangos compatibles de pyproject.toml.
+-e .[test]

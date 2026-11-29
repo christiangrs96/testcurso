@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0016",
+ "archivo": "OFI-0016.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": null,
+  "cargo": "Jefe de Equipo DEMO",
+  "emisor": "Intendencia DEMO de Riesgos Operacionales",
+  "entidad": "Seguros Vicuna DEMO S.A.",
+  "fecha": "2026-03-13",
+  "firmante": "Milagros Mendoza Flores",
+  "numero_oficio": "0615-2026-ID/DRO",
+  "plazo_dias": 10.0,
+  "referencia": "Carta N° 216-2026 de Seguros Vicuna DEMO S.A.",
+  "ruc": "20995524318"
+ },
+ "revision_humana": true
+}

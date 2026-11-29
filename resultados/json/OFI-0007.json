@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0007",
+ "archivo": "OFI-0007.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Requerimiento de informacion sobre polizas colectivas emitidas en el semestre",
+  "cargo": "Jefe de Equipo DEMO",
+  "emisor": "Intendencia DEMO de Conducta de Mercado",
+  "entidad": "Seguros Vicuna DEMO S.A.",
+  "fecha": "2026-05-13",
+  "firmante": "Milagros Medina Lazo",
+  "numero_oficio": "0070-2026-ID/DCM",
+  "plazo_dias": 7.0,
+  "referencia": "Carta N° 333-2026 de Seguros Vicuna DEMO S.A.",
+  "ruc": "20995524318"
+ },
+ "revision_humana": false
+}

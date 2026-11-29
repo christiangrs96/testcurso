@@ -1,0 +1,11 @@
+﻿tipo,campo,esperados,correctos,vacios,exactitud
+oficio,asunto,20,19,1,0.95
+oficio,cargo,20,20,0,1.0
+oficio,emisor,20,20,0,1.0
+oficio,entidad,20,20,0,1.0
+oficio,fecha,20,20,0,1.0
+oficio,firmante,20,20,0,1.0
+oficio,numero_oficio,20,20,0,1.0
+oficio,plazo_dias,20,20,0,1.0
+oficio,referencia,20,20,0,1.0
+oficio,ruc,20,20,0,1.0

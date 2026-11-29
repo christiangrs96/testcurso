@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0011",
+ "archivo": "OFI-0011.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Requerimiento de informacion sobre polizas colectivas emitidas en el semestre",
+  "cargo": "Intendente DEMO",
+  "emisor": "Intendencia DEMO de Conducta de Mercado",
+  "entidad": "Seguros Tierra Firme DEMO S.A.",
+  "fecha": "2026-01-22",
+  "firmante": "Victor Bravo Torres",
+  "numero_oficio": "0986-2026-ID/DSF",
+  "plazo_dias": 10.0,
+  "referencia": "Carta N° 263-2026 de Seguros Tierra Firme DEMO S.A.",
+  "ruc": "20998253889"
+ },
+ "revision_humana": false
+}

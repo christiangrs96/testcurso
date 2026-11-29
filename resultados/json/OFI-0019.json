@@ -1,0 +1,19 @@
+{
+ "doc_id": "OFI-0019",
+ "archivo": "OFI-0019.pdf",
+ "tipo": "oficio",
+ "estado": "ok",
+ "campos": {
+  "asunto": "Requerimiento de informacion sobre contratos de credito de consumo",
+  "cargo": "Intendente DEMO Adjunto",
+  "emisor": "Intendencia DEMO de Supervision Financiera",
+  "entidad": "Caja Rural Valle Verde DEMO S.A.",
+  "fecha": "2026-02-08",
+  "firmante": "Milagros Sandoval Ccori",
+  "numero_oficio": "0027-2026-ID/DRO",
+  "plazo_dias": 10.0,
+  "referencia": "Carta N° 199-2026 de Caja Rural Valle Verde DEMO S.A.",
+  "ruc": "20996964281"
+ },
+ "revision_humana": false
+}
